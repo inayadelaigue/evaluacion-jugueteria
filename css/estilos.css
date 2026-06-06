@@ -1,0 +1,425 @@
+/*limpiar espacios del navegador*/
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/*pone la letra en toda la pagina*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #3cf0e1;
+}
+
+/*da color y espacio a la cabecera*/
+header {
+    background-color: #92eeee;
+    padding: 15px 20px;
+}
+
+/*contenedor de cabecera*/
+.contenedor-cabecera {
+    display: flex;
+    align-items: center;
+}
+
+/*logo*/
+.logo {
+    width: 25%;
+}
+
+/*configura el logo*/
+.logo img {
+    width: 250px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
+}
+
+/*menu principal con hipervinculos*/
+nav {
+    width: 50%;
+    text-align: center;
+}
+
+/*menu hipervinculos*/
+nav ul {
+    list-style: none;
+}
+
+/*pone opciones del menu una al ladito de la otra*/
+nav ul li {
+    display: inline;
+    margin-left: 8px;
+    margin-right: 8px;
+}
+
+/*deja los enlaces en cajitas*/
+nav ul li a {
+    background-color: #0b75d1;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 12px 18px;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+}
+
+/*cambia color al pasar el mouse*/
+nav ul li a:hover {
+    background-color: #ff8c00;
+    color: white;
+}
+
+/*espacio para centrar el menu*/
+.espacio {
+    width: 25%;
+}
+
+/*imagen principal*/
+.imagen-principal {
+    background-color: #3cbdf0;
+    padding: 25px;
+    text-align: center;
+}
+
+.imagen-principal h2 {
+    font-size: 30px;
+    margin-bottom: 5px;
+}
+
+.imagen-principal p {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+/*imagen principal*/
+.imagen-principal img {
+    width: 88%;
+    height: auto;
+    border: 3px solid #f5f1f1;
+    border-radius: 12px;
+}
+
+/*datos de la empresa*/
+.datos-empresa {
+    background-color: #ff8c00;
+    border: 3px solid #faf8f8;
+    margin: 20px;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+}
+
+/*imagen de gerente*/
+.imagen-gerente {
+    width: 28%;
+    text-align: center;
+}
+
+.imagen-gerente img {
+    width: 180px;
+    height: 180px;
+    border: 3px solid #fcfbfb;
+    border-radius: 12px;
+}
+
+/*informacion de empresa*/
+.info-empresa {
+    width: 72%;
+    border: 3px solid #fcfafa;
+    padding: 25px;
+    margin-left: 20px;
+    border-radius: 12px;
+}
+
+.info-empresa h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.info-empresa p {
+    margin-bottom: 18px;
+    font-weight: bold;
+}
+
+/*imagen representativa*/
+.imagen-representativa {
+    background-color: #c8e429;
+    border: 3px solid #faf6f6;
+    margin: 20px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.imagen-representativa h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.imagen-representativa img {
+    width: 85%;
+    height: auto;
+    border: 3px solid #fdfbfb;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.imagen-representativa p {
+    font-size: 17px;
+}
+
+/*pie de pagina*/
+footer {
+    background-color: #7937e2ad;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-weight: bold;
+    border-radius: 12px;
+}
+/*galeria de productos*/
+.galeria {
+    background-color: #3cf0e1;
+    padding: 25px;
+    text-align: center;
+}
+
+.galeria h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/*lista de productos*/
+.lista-productos {
+    text-align: center;
+}
+
+/*producto*/
+.producto {
+    background-color: #ffffff;
+    border: 3px solid #ffffff;
+    border-radius: 12px;
+    width: 28%;
+    display: inline-block;
+    vertical-align: top;
+    margin: 15px;
+    padding: 15px;
+    text-align: center;
+}
+
+.producto h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.producto p {
+    margin-bottom: 10px;
+}
+
+.producto img {
+    width: 170px;
+    max-width: 100%;
+    height: auto;
+    border: 3px solid #0b75d1;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+/*texto cantidad*/
+.producto label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.producto input {
+    width: 60px;
+    padding: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #333;
+    border-radius: 6px;
+}
+/*formulario de login*/
+.login {
+    background-color: #9c32f3ad;
+    padding: 40px;
+    text-align: center;
+}
+
+.login h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.login form {
+    background-color: rgb(69, 201, 179);
+    width: 350px;
+    margin: auto;
+    padding: 25px;
+    border: 1px solid #ccc;
+    border-radius: 12px;
+}
+
+.login label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.login input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/*botoncito de login o ingresar*/
+.login button {
+    background-color: #4143d3;
+    color: rgb(252, 248, 248);
+    padding: 10px;
+    width: 100%;
+    border: 0;
+    border-radius: 8px;
+}
+
+/*responsividad*/
+@media screen and (max-width: 768px) {
+
+    /*cabecera en pantalla pequeña*/
+    .contenedor-cabecera {
+        display: block;
+        text-align: center;
+    }
+
+    /*logo en pantalla pequeña*/
+    .logo {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .logo img {
+        width: 150px;
+    }
+
+    /*menu en pantalla pequeña*/
+    nav {
+        width: 100%;
+    }
+
+    nav ul li {
+        display: block;
+        margin: 10px;
+    }
+
+    /*deja las cajitas del menu una debajo de la otra*/
+    nav ul li a {
+        display: block;
+        margin: 8px;
+    }
+
+    /*oculta el espacio en pantalla pequeña*/
+    .espacio {
+        display: none;
+    }
+
+    /*imagen principal en pantalla pequeña*/
+    .imagen-principal {
+        padding: 20px;
+    }
+
+    .imagen-principal h2 {
+        font-size: 24px;
+    }
+
+    .imagen-principal p {
+        font-size: 16px;
+    }
+
+    .imagen-principal img {
+        width: 100%;
+        height: auto;
+    }
+
+    /*datos de empresa en pantalla pequeña*/
+    .datos-empresa {
+        display: block;
+        text-align: center;
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .imagen-gerente {
+        width: 100%;
+        margin-bottom: 15px;
+    }
+
+    .imagen-gerente img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .info-empresa {
+        width: auto;
+        margin-left: 0;
+        text-align: left;
+        padding: 15px;
+    }
+
+    .info-empresa h2 {
+        text-align: center;
+        font-size: 24px;
+    }
+
+    /*imagen representativa en pantalla pequeña*/
+    .imagen-representativa {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .imagen-representativa h2 {
+        font-size: 24px;
+    }
+
+    .imagen-representativa img {
+        width: 100%;
+        height: auto;
+    }
+
+    .imagen-representativa p {
+        font-size: 16px;
+    }
+
+    /*formulario en pantalla pequeña*/
+    .login {
+        padding: 25px;
+    }
+
+    .login form {
+        width: auto;
+    }
+
+    /*pie de pagina en pantalla pequeña*/
+    footer {
+        padding: 15px;
+    }
+        /*galeria en pantalla pequeña*/
+    .galeria {
+        padding: 15px;
+    }
+
+    .producto {
+        width: auto;
+        display: block;
+        margin: 15px 0;
+    }
+
+    .producto img {
+        width: 100%;
+        height: auto;
+    }
+}
